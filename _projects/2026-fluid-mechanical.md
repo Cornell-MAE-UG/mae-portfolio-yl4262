@@ -6,3 +6,5 @@ technologies: []
 image: /assets/kirby.jpg
 ---
 ## MAE 3230 Fluid Mechanical Dissection
+
+We are taking apart a VVT cam phaser. 
