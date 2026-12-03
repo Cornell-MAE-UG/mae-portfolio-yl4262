@@ -1,7 +1,7 @@
 ---
 layout: project
-title: 2D Linear Actuator and Bar Design
-description: Statics and Mechanics of Materials
+title: MAE 2020: 2D Linear Actuator and Bar Design
+description: Statics and Mechanics of Materials Final Portfolio Project
 technologies: []
 image: /assets/images/hw-4-portfolio.jpg
 ---
